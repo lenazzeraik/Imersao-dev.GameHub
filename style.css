@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,300&family=Orbitron:wght@700&display=swap');
+
+/* Estilos Gerais */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: #1a1a2e; /* Fundo Cyberpunk */
+    color: #e0e0e0; /* Texto principal mais suave */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    background-color: #1a1a2e; /* Mantém o fundo principal */
+    flex: 1; /* Faz o conteúdo principal crescer e empurrar o rodapé para baixo */
+}
+
+/* Cabeçalho */
+header {
+    background-color: #16213e; /* Cabeçalho Cyberpunk */
+    color: white;
+    padding: 2rem; /* Aumentei mais o padding vertical e horizontal */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #9f7aea; /* Borda roxa de destaque */
+}
+
+header h1 {
+    margin: 0; /* Removemos a margem que existia antes */
+    font-family: 'Orbitron', sans-serif; /* Nova fonte para o título */
+    font-weight: 700;
+}
+
+/* Novo container para agrupar título e subtítulo */
+.titulo-container {
+    display: flex; /* Coloca os itens lado a lado */
+    align-items: baseline; /* Alinha pela base do texto, fica ótimo para fontes de tamanhos diferentes */
+    gap: 0.75rem; /* Adiciona um espaço entre o título e o subtítulo */
+}
+
+.subtitulo {
+    /* A margem não é mais necessária aqui, pois o 'gap' e 'align-items' cuidam do posicionamento */
+    margin: 0;
+    padding: 0;
+    font-size: 1.1rem;
+    color: #ccc;
+    font-weight: normal; /* Garante que não herde negrito */
+    font-family: 'Exo 2', sans-serif; /* Nova fonte para o subtítulo */
+    font-style: italic; /* Deixa a fonte em itálico */
+    font-weight: 300; /* Usa o peso mais leve da fonte importada */
+}
+
+/* Alterado de 'header div' para '.controles-container' para ser mais específico */
+.controles-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px; /* Aumenta ainda mais o espaçamento entre os controles */
+    margin-left: auto; /* Empurra o bloco de controles para a direita */
+}
+
+input[type="text"] {
+    padding: 10px 20px 10px 40px; /* Adiciona espaço à esquerda para o ícone */
+    border-radius: 25px; /* Cria o formato de pílula */
+    border: none; /* Remove a borda para um visual minimalista */
+    width: 300px;
+    font-size: 0.9rem;
+    background-color: #1a1a2e; /* Fundo escuro para o input */
+    color: white; /* Cor do texto digitado */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%239f7aea' class='bi bi-search' viewBox='0 0 16 16'%3E%3Cpath d='M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: 15px center;
+    border: 1px solid #4e657a;
+}
+
+/* Estiliza o texto do placeholder para ter boa legibilidade */
+input[type="text"]::placeholder {
+    color: rgba(255, 255, 255, 0.7); /* Branco com um pouco de transparência */
+}
+
+button {
+    padding: 8px 15px;
+    border-radius: 4px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+/* Cards de Conteúdo */
+.card-container {
+    display: grid; /* Muda para Grid */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Cria colunas responsivas */
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #16213e; /* Fundo do card igual ao header */
+    border: 1px solid #4e657a; /* Borda sutil */
+    border-radius: 8px;
+    padding: 0; /* Remove padding para a imagem colar na borda */
+    /* width: 300px; */ /* Removido para o grid controlar */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    display: flex; /* Ativa o Flexbox */
+    flex-direction: column; /* Empilha os itens verticalmente */
+    animation: fadeIn 0.5s ease-out forwards;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transição suave para o hover */
+}
+
+.card-imagem {
+    width: 100%;
+    height: 150px; /* Altura da imagem do card */
+    object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
+    border-top-left-radius: 8px; /* Arredonda o canto superior esquerdo */
+    border-top-right-radius: 8px; /* Arredonda o canto superior direito */
+    background-color: #1a1a2e; /* Cor de fundo caso a imagem não carregue */
+}
+
+/* Container para o conteúdo de texto do card */
+.card-conteudo {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Faz este container crescer */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Levanta o card */
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5), 0 0 8px #9f7aea; /* Sombra roxa no hover */
+}
+
+.card-descricao {
+    flex-grow: 1; /* Faz a descrição crescer e ocupar o espaço disponível */
+}
+
+/* Estilos para as tags dentro do card */
+.card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px; /* Adiciona um espaço antes do botão */
+}
+
+.tag {
+    background-color: #4e657a; /* Fundo da tag */
+    color: #e0e0e0; /* Texto da tag */
+    padding: 4px 8px;
+    border-radius: 12px; /* Deixa a tag com formato de pílula */
+    font-size: 0.75rem; /* Fonte um pouco menor */
+    font-weight: 500;
+    text-transform: capitalize; /* Deixa a primeira letra de cada tag maiúscula */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.tag:hover {
+    background-color: #9f7aea; /* Cor de destaque no hover */
+    transform: scale(1.05); /* Aumenta um pouco a tag */
+}
+
+.card-button {
+    margin-top: auto; /* Empurra o botão para o final do card */
+    padding: 10px 15px;
+    background-color: #9f7aea; /* Cor de destaque */
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 20px; /* Formato de pílula */
+    transition: background-color 0.3s ease;
+}
+
+.card-button:hover {
+    background-color: #8963d1; /* Tom mais escuro do roxo */
+}
+
+.mensagem-vazio {
+    text-align: center;
+    width: 100%;
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+/* --- Estilos para o novo menu de Filtros --- */
+
+.filtro-container {
+    position: relative; /* Necessário para posicionar a lista dropdown */
+    background-color: transparent; /* Fundo transparente */
+    padding: 10px 20px; /* Mesmo padding do campo de busca */
+    border-radius: 25px;
+    border: 1px solid #4e657a; /* Borda igual ao input */
+    cursor: pointer;
+    color: white; /* Cor do texto para branco */
+    user-select: none; /* Impede que o texto "Filtros" seja selecionado */
+    white-space: nowrap; /* Impede que o texto do botão quebre em duas linhas */
+    font-size: 1rem; /* Garante consistência no tamanho da fonte */
+}
+
+.filtro-lista {
+    display: none; /* Esconde a lista por padrão */
+    position: absolute;
+    top: 100%; /* Posiciona a lista logo abaixo do botão "Filtros" */
+    left: 0;
+    background-color: #16213e; /* Fundo escuro, igual ao do cabeçalho */
+    list-style: none;
+    padding: 0;
+    margin-top: 2px; /* Remove o espaço para evitar que o menu desapareça */
+    border-radius: 8px; /* Bordas um pouco mais arredondadas */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 10; /* Garante que a lista fique sobre outros elementos */
+    min-width: 150px;
+    max-height: 250px; /* Define uma altura máxima para a lista */
+    overflow-y: auto; /* Adiciona uma barra de rolagem vertical se o conteúdo ultrapassar a altura máxima */
+}
+
+.filtro-container:hover .filtro-lista {
+    display: block; /* Mostra a lista quando o mouse está sobre o container */
+}
+
+.filtro-lista li {
+    padding: 10px 15px; /* Adiciona espaçamento para facilitar o clique */
+    color: rgba(255, 255, 255, 0.9); /* Texto branco com leve transparência */
+}
+
+.filtro-lista li:hover {
+    background-color: #1a1a2e; /* Tom de fundo no hover */
+    color: white;
+}
+
+.filtro-lista li.filtro-ativo {
+    background-color: #9f7aea; /* Cor de destaque para o item ativo */
+    font-weight: bold; /* Deixa o texto em negrito */
+    color: white;
+}
+
+/* Adiciona o ícone de "verificado" antes do texto do filtro ativo */
+.filtro-lista li.filtro-ativo::before {
+    content: '✓ ';
+    color: white;
+}
+
+/* Animação para os cards */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.no-hover {
+    pointer-events: none;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #16213e; /* Rodapé Cyberpunk */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #9f7aea; /* Cor de destaque no hover */
+}
+
+.footer-icon {
+    width: 20px;
+    height: 20px;
+    fill: currentColor; /* O ícone herda a cor do link 'a' */
+}

@@ -1,0 +1,194 @@
+[
+{
+    "nome":"Valorant",
+    "ano": 2020,
+    "imagem": "images/valorant.jpg",
+    "descrição": "Valorant é um jogo eletrônico de tiro em primeira pessoa tático, gratuito para jogar, desenvolvido e publicado pela Riot Games, que combina elementos de jogos como Counter-Strike e Overwatch.",
+    "link": "https://playvalorant.com/pt-br/",
+    "tags": ["tiro", "tático", "fps"]
+},
+{
+    "nome":"League of Legends",
+    "ano": 2009,
+    "imagem": "images/league-of-legends.jpg",
+    "descrição": "League of Legends(LoL) é um jogo eletrônico do gênero Multiplayer Online Battle Arena (MOBA), desenvolvido pela Riot Games.",
+    "link": "https://www.leagueoflegends.com/pt-br/",
+    "tags": ["moba", "estratégia"]
+},
+{
+    "nome":"Fortnite",
+    "ano": 2017,
+    "imagem": "images/fortnite.jpg",
+    "descrição": "Fortnite é um jogo eletrônico de sobrevivência e battle royale desenvolvido pela Epic Games. O jogo é conhecido por sua mecânica de construção e eventos ao vivo que mudam o mapa e a jogabilidade.",
+    "link": "https://www.epicgames.com/fortnite/pt-BR/home",
+    "tags": ["battle royale", "sobrevivência", "construção", "tiro"]
+},
+{
+    "nome":"Minecraft",
+    "ano": 2011,
+    "imagem": "images/minecraft.jpg",
+    "descrição": "Minecraft é um jogo eletrônico do tipo sandbox que permite aos jogadores construir com uma variedade de blocos diferentes em um mundo 3D gerado proceduralmente. Outras atividades no jogo incluem exploração, coleta de recursos, artesanato e combate.",
+    "link": "https://www.minecraft.net/pt-br",
+    "tags": ["sandbox", "sobrevivência", "construção", "mundo aberto"]
+},
+{
+    "nome":"Among Us",
+    "ano": 2018,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/945360/capsule_616x353.jpg?t=1694024340",
+    "descrição": "Among Us é um jogo eletrônico multiplayer de dedução social desenvolvido pela InnerSloth. Os jogadores são tripulantes em uma nave espacial, mas entre eles há impostores cujo objetivo é sabotar a nave e eliminar a tripulação sem serem descobertos.",
+    "link": "https://www.innersloth.com/games/among-us/",
+    "tags": ["dedução social", "multiplayer", "casual"]
+},
+{
+    "nome":"The Last of Us Part I",
+    "ano": 2013,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1888930/capsule_616x353.jpg?t=1699032023",
+    "descrição": "The Last of Us é um jogo eletrônico de ação-aventura e sobrevivência desenvolvido pela Naughty Dog. A trama segue Joel, um contrabandista encarregado de escoltar a adolescente Ellie através de um Estados Unidos pós-apocalíptico.",
+    "link": "https://www.playstation.com/pt-br/games/the-last-of-us-part-i/",
+    "tags": ["ação", "aventura", "sobrevivência", "zumbi", "história"]
+},
+{
+    "nome":"Project Zomboid",
+    "ano": 2013,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/108600/capsule_616x353.jpg?t=1702482274",
+    "descrição": "Project Zomboid é um jogo de sobrevivência de mundo aberto com temática de apocalipse zumbi. O jogador deve sobreviver o maior tempo possível em um mundo infestado, gerenciando fome, sede, ferimentos e sanidade.",
+    "link": "https://projectzomboid.com/",
+    "tags": ["sobrevivência", "zumbi", "mundo aberto", "rpg"]
+},
+{
+    "nome":"The Sims 4",
+    "ano": 2014,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1222670/capsule_616x353.jpg?t=1707933994",
+    "descrição": "The Sims 4 é um jogo de simulação de vida que permite aos jogadores criar e controlar pessoas em um mundo virtual. Você pode construir casas, desenvolver carreiras, formar relacionamentos e viver diversas histórias.",
+    "link": "https://www.ea.com/pt-br/games/the-sims/the-sims-4",
+    "tags": ["simulação", "vida virtual", "casual"]
+},
+{
+    "nome":"Far Cry 6",
+    "ano": 2021,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/2369390/capsule_616x353.jpg?t=1707412185",
+    "descrição": "Far Cry 6 é um jogo de tiro em primeira pessoa de mundo aberto desenvolvido pela Ubisoft. O jogador assume o papel de um guerrilheiro tentando libertar a nação caribenha fictícia de Yara de seu ditador.",
+    "link": "https://www.ubisoft.com/pt-br/game/far-cry/far-cry-6",
+    "tags": ["tiro", "mundo aberto", "fps", "ação"]
+},
+{
+    "nome":"Red Dead Redemption 2",
+    "ano": 2018,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/capsule_616x353.jpg?t=1695140956",
+    "descrição": "Um épico de faroeste da Rockstar Games sobre honra e lealdade no alvorecer da era moderna. Jogue como Arthur Morgan, um fora da lei em uma gangue que precisa roubar, lutar e sobreviver no coração da América.",
+    "link": "https://www.rockstargames.com/reddeadredemption2/br",
+    "tags": ["ação", "aventura", "mundo aberto", "história", "faroeste"]
+},
+{
+    "nome":"Stardew Valley",
+    "ano": 2016,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/413150/capsule_616x353.jpg?t=1666915641",
+    "descrição": "Você herdou a antiga fazenda do seu avô em Stardew Valley. Com ferramentas de segunda mão e algumas moedas, você parte para começar sua nova vida. Um RPG de simulação de fazenda com final aberto.",
+    "link": "https://www.stardewvalley.net/",
+    "tags": ["simulação", "rpg", "fazenda", "casual", "pixel art"]
+},
+{
+    "nome":"Cyberpunk 2077",
+    "ano": 2020,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/capsule_616x353.jpg?t=1702482244",
+    "descrição": "Cyberpunk 2077 é um RPG de ação e aventura em mundo aberto ambientado em Night City, uma megalópole obcecada por poder, glamour e modificações corporais. Você joga como V, um mercenário fora da lei.",
+    "link": "https://www.cyberpunk.net/br/pt-br/",
+    "tags": ["rpg", "mundo aberto", "ação", "fps", "sci-fi", "cyberpunk"]
+},
+{
+    "nome":"Hades",
+    "ano": 2020,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1145360/capsule_616x353.jpg?t=1693589999",
+    "descrição": "Desafie o deus dos mortos enquanto você batalha para sair do Submundo da mitologia grega neste 'roguelike' dos criadores de Bastion e Transistor. Cada tentativa de fuga revela mais da história.",
+    "link": "https://www.supergiantgames.com/games/hades/",
+    "tags": ["roguelike", "ação", "rpg", "mitologia"]
+},
+{
+    "nome":"Elden Ring",
+    "ano": 2022,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg?t=1703250218",
+    "descrição": "Levante-se, Maculado, e seja guiado pela graça para brandir o poder do Anel Prístino e se tornar um Lorde Prístino nas Terras Intermédias. Um vasto RPG de ação e fantasia da FromSoftware.",
+    "link": "https://pt.bandainamcoent.eu/elden-ring/elden-ring",
+    "tags": ["rpg", "mundo aberto", "ação", "fantasia", "souls-like"]
+},
+{
+    "nome":"Animal Crossing: New Horizons",
+    "ano": 2020,
+    "imagem": "images/animal-crossing.jpg",
+    "descrição": "Escape para uma ilha deserta e crie seu próprio paraíso enquanto explora, cria e personaliza. Sua ilha tem uma riqueza de recursos naturais que podem ser usados para criar de tudo, desde ferramentas a confortos.",
+    "link": "https://www.nintendo.com/pt-br/store/products/animal-crossing-new-horizons-switch/",
+    "tags": ["simulação", "vida virtual", "casual", "cozy", "construção"]
+},
+{
+    "nome":"Spiritfarer",
+    "ano": 2020,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/972660/capsule_616x353.jpg?t=1696534241",
+    "descrição": "Um jogo de gerenciamento sobre a morte. Como a nova barqueira dos mortos, construa um barco para explorar o mundo, faça amizade com espíritos e cuide deles antes de finalmente liberá-los para a vida após a morte.",
+    "link": "https://thunderlotusgames.com/spiritfarer/",
+    "tags": ["simulação", "aventura", "indie", "cozy", "história"]
+},
+{
+    "nome":"Unpacking",
+    "ano": 2021,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1135690/capsule_616x353.jpg?t=1687941910",
+    "descrição": "Um jogo de quebra-cabeça zen sobre a experiência de tirar pertences de caixas e encaixá-los em uma nova casa. Descubra pistas sobre a vida que está desempacotando.",
+    "link": "https://www.unpackinggame.com/",
+    "tags": ["quebra-cabeça", "casual", "indie", "cozy", "pixel art"]
+},
+{
+    "nome":"The Witcher 3: Wild Hunt",
+    "ano": 2015,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/292030/capsule_616x353.jpg?t=1700052994",
+    "descrição": "Um RPG de mundo aberto de fantasia sombria, onde você joga como Geralt de Rivia, um caçador de monstros profissional em busca de sua filha adotiva.",
+    "link": "https://www.thewitcher.com/br/pt/witcher3",
+    "tags": ["rpg", "mundo aberto", "fantasia", "ação", "história"]
+},
+{
+    "nome":"Hollow Knight",
+    "ano": 2017,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/367520/capsule_616x353.jpg?t=1667006028",
+    "descrição": "Um jogo de ação e aventura 2D em estilo metroidvania. Explore um vasto reino de insetos, lute contra criaturas e desvende mistérios antigos em Hallownest.",
+    "link": "https://www.hollowknight.com/",
+    "tags": ["metroidvania", "indie", "plataforma", "ação", "aventura"]
+},
+{
+    "nome":"Portal 2",
+    "ano": 2011,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/620/capsule_616x353.jpg?t=1690569975",
+    "descrição": "Um jogo de quebra-cabeça em primeira pessoa. Use um dispositivo de portais para resolver puzzles desafiadores em uma campanha cooperativa e para um jogador.",
+    "link": "https://www.thinkwithportals.com/",
+    "tags": ["quebra-cabeça", "puzzle", "primeira pessoa", "co-op", "sci-fi"]
+},
+{
+    "nome":"Baldur's Gate 3",
+    "ano": 2023,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg?t=1703250219",
+    "descrição": "Um RPG de nova geração ambientado no mundo de Dungeons & Dragons, onde suas escolhas moldam uma história de companheirismo e traição, sobrevivência e sacrifício, e a atração do poder absoluto.",
+    "link": "https://baldursgate3.game/",
+    "tags": ["rpg", "fantasia", "mundo aberto", "estratégia", "história"]
+},
+{
+    "nome":"Palworld",
+    "ano": 2024,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1623730/capsule_616x353.jpg?t=1706234237",
+    "descrição": "Um jogo de sobrevivência e criação em mundo aberto com criaturas misteriosas chamadas 'Pals'. Lute, cultive, construa e trabalhe ao lado de Pals em um vasto mundo.",
+    "link": "https://www.pocketpair.jp/palworld",
+    "tags": ["sobrevivência", "mundo aberto", "construção", "crafting", "multiplayer"]
+},
+{
+    "nome":"Helldivers 2",
+    "ano": 2024,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/553850/capsule_616x353.jpg?t=1707490053",
+    "descrição": "Junte-se aos Helldivers para lutar pela liberdade em uma galáxia hostil neste jogo de tiro cooperativo em terceira pessoa. Lute contra hordas de inimigos alienígenas com seus amigos.",
+    "link": "https://www.playstation.com/pt-br/games/helldivers-2/",
+    "tags": ["tiro", "co-op", "multiplayer", "ação", "sci-fi"]
+},
+{
+    "nome":"God of War",
+    "ano": 2018,
+    "imagem": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/capsule_616x353.jpg?t=1695665801",
+    "descrição": "Kratos, agora vivendo como um homem fora da sombra dos deuses, se aventura no brutal deserto nórdico com seu filho Atreus, lutando para cumprir uma missão profundamente pessoal.",
+    "link": "https://www.playstation.com/pt-br/games/god-of-war/",
+    "tags": ["ação", "aventura", "história", "mitologia", "fantasia"]
+}
+]
